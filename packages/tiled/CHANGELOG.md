@@ -1,3 +1,7 @@
+## 0.12.1
+
+ - **FIX**: Parse lowercase text object attributes ([#104](https://github.com/flame-engine/tiled.dart/issues/104)). ([0f48d89c](https://github.com/flame-engine/tiled.dart/commit/0f48d89c3c5f776c4365596f2b557c85f608971d))
+
 ## 0.12.0
 
 > Note: This release has breaking changes.

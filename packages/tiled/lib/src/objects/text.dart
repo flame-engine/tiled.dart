@@ -71,14 +71,14 @@ class Text {
 
   Text.parse(Parser parser)
     : this(
-        fontFamily: parser.getString('fontFamily', defaults: 'sans-serif'),
-        pixelSize: parser.getInt('pixelSize', defaults: 16),
+        fontFamily: parser.getString('fontfamily', defaults: 'sans-serif'),
+        pixelSize: parser.getInt('pixelsize', defaults: 16),
         color: parser.getString('color', defaults: '#000000'),
         text:
             parser.getInnerTextOrNull() ??
             parser.getString('text', defaults: ''),
-        hAlign: parser.getHAlign('hAlign', defaults: HAlign.left),
-        vAlign: parser.getVAlign('vAlign', defaults: VAlign.top),
+        hAlign: parser.getHAlign('halign', defaults: HAlign.left),
+        vAlign: parser.getVAlign('valign', defaults: VAlign.top),
         bold: parser.getBool('bold', defaults: false),
         italic: parser.getBool('italic', defaults: false),
         underline: parser.getBool('underline', defaults: false),

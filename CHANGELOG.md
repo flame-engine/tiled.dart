@@ -3,6 +3,27 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2026-12-18
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
+ - There are no breaking changes in this release.
+
+Packages with other changes:
+
+ - [`tiled` - `v0.12.1`](#tiled---v0121)
+
+---
+
+#### `tiled` - `v0.12.1`
+
+ - **FIX**: Parse lowercase text object attributes ([#104](https://github.com/flame-engine/tiled.dart/issues/104)). ([0f48d89c](https://github.com/flame-engine/tiled.dart/commit/0f48d89c3c5f776c4365596f2b557c85f608971d))
+
+
 ## 2026-09-15
 
 ### Changes

@@ -1,3 +1,8 @@
+## 0.12.2
+
+ - **FIX**: write the default object group color as #a0a0a4 ([#107](https://github.com/flame-engine/tiled.dart/issues/107)). ([bc93481f](https://github.com/flame-engine/tiled.dart/commit/bc93481f0ad627dc3b48015f1f51ec1bf1ade2b1))
+ - **FIX**: give Group layers the group layer type ([#106](https://github.com/flame-engine/tiled.dart/issues/106)). ([84d4ee0d](https://github.com/flame-engine/tiled.dart/commit/84d4ee0d9ebaa4a65a3aad883a44ff534215bbdf))
+
 ## 0.12.1
 
  - **FIX**: Parse lowercase text object attributes ([#104](https://github.com/flame-engine/tiled.dart/issues/104)). ([0f48d89c](https://github.com/flame-engine/tiled.dart/commit/0f48d89c3c5f776c4365596f2b557c85f608971d))

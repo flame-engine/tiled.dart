@@ -740,6 +740,6 @@ class Group extends Layer {
     super.visible,
     super.properties,
   }) : super(
-         type: LayerType.imageLayer,
+         type: LayerType.group,
        );
 }

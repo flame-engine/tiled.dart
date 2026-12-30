@@ -3,6 +3,28 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2026-12-30
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
+ - There are no breaking changes in this release.
+
+Packages with other changes:
+
+ - [`tiled` - `v0.12.2`](#tiled---v0122)
+
+---
+
+#### `tiled` - `v0.12.2`
+
+ - **FIX**: write the default object group color as #a0a0a4 ([#107](https://github.com/flame-engine/tiled.dart/issues/107)). ([bc93481f](https://github.com/flame-engine/tiled.dart/commit/bc93481f0ad627dc3b48015f1f51ec1bf1ade2b1))
+ - **FIX**: give Group layers the group layer type ([#106](https://github.com/flame-engine/tiled.dart/issues/106)). ([84d4ee0d](https://github.com/flame-engine/tiled.dart/commit/84d4ee0d9ebaa4a65a3aad883a44ff534215bbdf))
+
+
 ## 2026-12-18
 
 ### Changes
